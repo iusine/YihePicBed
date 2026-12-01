@@ -211,7 +211,9 @@
 </template>
 
 <script>
-import { ElMessage, ElMessageBox } from 'element-plus'
+import { ElMessage } from 'element-plus/es/components/message/index'
+import { ElMessageBox } from 'element-plus/es/components/message-box/index'
+import 'element-plus/es/components/message-box/style/css'
 import { Upload, UploadFilled, Link, Delete, FolderAdd, Folder, Rank, ArrowRight } from '@element-plus/icons-vue'
 import SvgIcon from "@/components/SvgIcon"
 import {

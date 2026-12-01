@@ -1,13 +1,13 @@
 import { createApp } from 'vue'
-import { ElMessage } from 'element-plus'
+// 只引入用到的 message 组件与样式，避免打包整个 element-plus
+import { ElMessage } from 'element-plus/es/components/message/index'
+import 'element-plus/es/components/message/style/css'
 import App from './App.vue'
 import router from './router'
 
 // A modern alternative to CSS resets
 import 'normalize.css/normalize.css'
-// element-plus (含暗色主题变量)
-import ElementPlus from 'element-plus'
-import 'element-plus/dist/index.css'
+// element-plus 暗色主题变量（组件样式由按需引入插件自动注入）
 import 'element-plus/theme-chalk/dark/css-vars.css'
 // global css
 import '@/styles/index.scss'
@@ -25,7 +25,6 @@ initTheme()
 
 const app = createApp(App)
 
-app.use(ElementPlus)
 app.use(Viewer)
 setupIcons(app)
 setupDirectives(app)

@@ -1,5 +1,5 @@
 import axios from 'axios'
-import { ElMessage } from 'element-plus'
+import { ElMessage } from 'element-plus/es/components/message/index'
 import NProgress from 'nprogress'
 import 'nprogress/nprogress.css'
 
